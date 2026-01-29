@@ -6,7 +6,9 @@ app.use(express.json());
 // "Base de datos" en memoria
 let users = [
   { id: 1, name: "Luis" },
-  { id: 2, name: "Ana" }
+  { id: 2, name: "Liseht" },
+  { id: 3, name: "Luna" },
+  { id: 4, name: "Lusi" }
 ];
 
 // GET
